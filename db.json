@@ -1,0 +1,55 @@
+{
+  "employees": [
+    {
+      "id": "2",
+      "displayId": 100002,
+      "name": "Jane Smith",
+      "email": "jane@example.com",
+      "role": "Manager",
+      "department": "HR",
+      "salary": 120000,
+      "joiningDate": "2019-05-15"
+    },
+    {
+      "id": "5813",
+      "displayId": 100003,
+      "name": "austin ",
+      "email": "austin.fredrick@btech.christuniversity.in",
+      "role": "Designer",
+      "department": "Marketing",
+      "salary": 150000,
+      "joiningDate": "2026-03-07"
+    },
+    {
+      "id": "4204",
+      "displayId": 100004,
+      "name": "jvc",
+      "email": "jvc@gmail.com",
+      "role": "Manager",
+      "department": "Marketing",
+      "salary": 1,
+      "joiningDate": "2026-03-07"
+    },
+    {
+      "id": "W1hzcZj",
+      "displayId": 100005,
+      "name": "deepika ",
+      "email": "deepika@gmail.com",
+      "role": "Analyst",
+      "department": "IT",
+      "salary": 150000,
+      "joiningDate": "2026-03-08"
+    },
+    {
+      "name": "kush",
+      "email": "kush@gmail.com",
+      "role": "Analyst",
+      "department": "Finance",
+      "salary": 126300,
+      "joiningDate": "2026-03-01",
+      "displayId": 131149,
+      "id": "vlOfxPJ"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
