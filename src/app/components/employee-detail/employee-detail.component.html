@@ -1,0 +1,13 @@
+<mat-card *ngIf="employee">
+  <mat-card-header>
+    <mat-card-title>{{ employee.name }}</mat-card-title>
+  </mat-card-header>
+  <mat-card-content>
+    <p><strong>ID:</strong> {{ employee.id }}</p>
+    <p><strong>Email:</strong> {{ employee.email }}</p>
+    <p><strong>Role:</strong> {{ employee.role }}</p>
+    <p><strong>Department:</strong> {{ employee.department }}</p>
+    <p><strong>Salary:</strong> {{ employee.salary }}</p>
+    <p><strong>Joining Date:</strong> {{ employee.joiningDate | date }}</p>
+  </mat-card-content>
+</mat-card>
